@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PathPilot AI-powered placement management system" />
+    <title>PathPilot | Placement intelligence</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#overview" data-view="overview" aria-label="PathPilot home">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>path<span>pilot</span></span>
+        </a>
+        <p class="workspace-label">Workspace</p>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="overview"><span>⌂</span> Overview</button>
+          <button class="nav-item" data-view="opportunities"><span>◈</span> Opportunities</button>
+          <button class="nav-item" data-view="applications"><span>▣</span> Applications <b id="application-count">3</b></button>
+          <button class="nav-item" data-view="resume"><span>✦</span> Resume studio</button>
+          <button class="nav-item" data-view="interviews"><span>◷</span> Interviews</button>
+        </nav>
+        <p class="workspace-label role-only" data-roles="recruiter">Hiring</p>
+        <nav class="main-nav role-only" data-roles="recruiter">
+          <button class="nav-item" data-view="talent"><span>◉</span> Talent intelligence</button>
+          <button class="nav-item" data-view="jobs"><span>＋</span> Manage jobs</button>
+        </nav>
+        <p class="workspace-label role-only" data-roles="tpo">Placement cell</p>
+        <nav class="main-nav role-only" data-roles="tpo">
+          <button class="nav-item" data-view="approvals"><span>✓</span> Approvals <b id="approval-count">5</b></button>
+          <button class="nav-item" data-view="drives"><span>◇</span> Placement drives</button>
+          <button class="nav-item" data-view="reports"><span>▤</span> Reports</button>
+        </nav>
+        <p class="workspace-label role-only" data-roles="admin">Platform</p>
+        <nav class="main-nav role-only" data-roles="admin">
+          <button class="nav-item" data-view="platform"><span>◌</span> System health</button>
+          <button class="nav-item" data-view="users"><span>♙</span> Users & access</button>
+          <button class="nav-item" data-view="audit"><span>≡</span> Audit trail</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <button class="nav-item" data-view="help"><span>?</span> Help center</button>
+          <button class="profile-card" id="profile-button" aria-label="Change demo role">
+            <span class="avatar avatar-student">AP</span>
+            <span class="profile-copy"><strong id="profile-name">Aarav Patel</strong><small id="profile-role">Student · CSE '27</small></span>
+            <span>⌄</span>
+          </button>
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="topbar">
+          <button class="menu-button" id="menu-button" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb" id="breadcrumb">Student workspace <span>/</span> Overview</div>
+          <div class="topbar-actions">
+            <button class="icon-button" id="search-button" aria-label="Search">⌕</button>
+            <button class="icon-button has-notice" id="notification-button" aria-label="Notifications">♧<i></i></button>
+            <button class="role-switch" id="role-switch">Student portal <span>⌄</span></button>
+          </div>
+        </header>
+        <section id="view-root" class="view-root" aria-live="polite"></section>
+      </main>
+    </div>
+    <div class="backdrop" id="backdrop"></div>
+    <div class="modal-layer" id="modal-layer" aria-live="assertive"></div>
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
